@@ -1,0 +1,31 @@
+{
+  "name": "task-express-m1-intro-crud-banks-ts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon src/app.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nqgsi/Task-Express-M1-Intro-Crud-Banks-TS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nqgsi/Task-Express-M1-Intro-Crud-Banks-TS/issues"
+  },
+  "homepage": "https://github.com/nqgsi/Task-Express-M1-Intro-Crud-Banks-TS#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "express": "^5.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mongoose": "^8.18.0"
+  }
+}
